@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/Next.js-073642?style=for-the-badge&logo=nextdotjs&logoColor=eee8d5" alt="Next.js"/>
 </p>
 
-### Frontend  basics
+### Frontend
 
 <details>
 <summary>Показать 5 репозиториев</summary>
