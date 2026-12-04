@@ -89,7 +89,7 @@
 | [**metods**](https://github.com/K0uzer/metods) | Методы, поиск и выдача книг; демонстрация выявляет ошибки хранения. | Проверки пройдены |
 | [**structs**](https://github.com/K0uzer/structs) | Структуры `Book`, `Member`, `Library` и конструкторы с проверками. | Проверки пройдены |
 | [**tests**](https://github.com/K0uzer/oop-tests) | Fake/stub-хранилище и заготовки тестов; несовместимость типов. | Не собирается |
-| [**itemStorage**](https://github.com/K0uzer/itemStorage) | HTTP CRUD API | Проверки пройдены |
+| [**itemStorage**](https://github.com/K0uzer/itemStorage) | HTTP CRUD API для хранилища | Проверки пройдены |
 
 </details>
 
