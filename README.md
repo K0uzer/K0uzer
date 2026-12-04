@@ -43,7 +43,7 @@
 
 </details>
 
-### Go basics
+### Go
 
 <details>
 <summary>Показать 18 репозиториев</summary>
@@ -73,7 +73,7 @@
 
 <a id="go-oop-backend"></a>
 
-### Go OOP / backend
+### Go OOP
 
 <details>
 <summary>Показать 9 репозиториев</summary>
